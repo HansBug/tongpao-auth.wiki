@@ -1,4 +1,4 @@
-在综述中已经提到，出于安全考虑，数据的交互是有凭证要求的。
+在[综述](https://github.com/HansBug/tongpao-auth/wiki/%E7%BB%BC%E8%BF%B0)中已经提到，出于安全考虑，数据的交互是有凭证要求的。
 
 **需要在headers中设置`Tongpao-Auth-appid`值为你的appid，同时将`Tongpao-Auth-secret`设置为你的SecretKey。**
 
