@@ -1,4 +1,4 @@
-在本例中，第三方app`我的应用`（官网`myapp.site`）想要请求用户数据（五种数据均请求），则可以在认证之前使用参数发送API发送一个参数包
+在本例中，第三方app`我的应用`（官网`myapp.site`）想要请求用户数据（五种数据均请求），则可以在认证之前使用[参数发送API](https://github.com/HansBug/tongpao-auth/wiki/%E6%95%B0%E6%8D%AE%E4%BA%A4%E4%BA%92API#%E5%8F%82%E6%95%B0%E5%8F%91%E9%80%81api---authssend_params)发送一个参数包
 ```json
 {
 	"redirect": "https://myapp.site/tongpao_login",
@@ -33,7 +33,7 @@
 
 用户登录成功后，页面将自动进行重定向。假设用户数据的code为`94vec06-9mknZI2LL7-UrpFs0VpwTAXGTUGlv6RUwc-vlwDSfAn4fTNWivvv00SiLjDsqRT4Z4EG6Z1G1qZm9CvZM8C5xA`，则在本demo中重定向地址为`https://myapp.site/tongpao_login?code=94vec06-9mknZI2LL7-UrpFs0VpwTAXGTUGlv6RUwc-vlwDSfAn4fTNWivvv00SiLjDsqRT4Z4EG6Z1G1qZm9CvZM8C5xA&status=233`
 
-最后，第三方app用code取回了该用户的数据（~~一般情况下同袍用户名等价于学号~~），形如
+最后，第三方app用code通过[数据取回API](https://github.com/HansBug/tongpao-auth/wiki/%E6%95%B0%E6%8D%AE%E4%BA%A4%E4%BA%92API#%E6%95%B0%E6%8D%AE%E5%8F%96%E5%9B%9Eapi---authsget_data)取回了该用户的数据（~~一般情况下同袍用户名等价于学号~~），形如
 ```json
 {
     "success": true,
